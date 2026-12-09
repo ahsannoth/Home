@@ -1,0 +1,6 @@
+{
+  "name": "Homebase",
+  "description": "Shared home coordination for flatmates, families, and hosts — manage sleep quiet hours, chores, groceries, and house notes calmly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
